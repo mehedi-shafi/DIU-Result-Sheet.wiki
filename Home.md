@@ -1,5 +1,14 @@
 # Welcome to the DIU-Result-Sheet wiki!
 
+### Before you go ahead read this
+The app is dead that's the first thing you should know.
+
+It's real [dead](https://github.com/mehedi-shafi/DIU-Result-Generator/wiki#death) now. I was getting (actually scrapping data from vus.daffodilvarsity.edu.bd) which is dead. And thus this is dead and I think will remain dead.
+
+**I have no connection or whatsoever to authority for getting data from database.** and the google reCaptcha v2.0+ is not bypassable (as of now). Therefore this app cannot get you data from [student portal](http://studentportal.diu.edu.bd/#/result) by scrapping. 
+
+However if you find any access to database you can use this as a skeleton app. Maybe let me know!! And make a pull request if you want my repo to have the latest update. 
+
 ## What is it?
 This is a result making web scrapping JAVA application to make a result sheet. Basically **Daffodil International University** which I study in does not provide a complete result sheet for each student in the website. They give semester wise result in HTML format. Which is why student often face difficulty counting the total CGPA or whatsoever.
 That is why I tried to build something like this. 
